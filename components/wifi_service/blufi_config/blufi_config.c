@@ -51,7 +51,7 @@
 #include "esp_bt_main.h"
 #include "esp_gap_bt_api.h"
 #elif CONFIG_BT_NIMBLE_ENABLED
-#include "esp_nimble_hci.h"
+// #include "esp_nimble_hci.h"
 #include "nimble/nimble_port.h"
 #include "nimble/nimble_port_freertos.h"
 #include "host/ble_hs.h"
@@ -298,8 +298,8 @@ static esp_err_t esp_blufi_gap_register_callback(void)
 
 esp_err_t esp_blufi_host_init(void)
 {
-    ESP_ERROR_CHECK(esp_nimble_hci_init());
-    nimble_port_init();
+    // ESP_ERROR_CHECK(esp_nimble_hci_init());
+    // nimble_port_init();
 
     ble_hs_cfg.reset_cb = blufi_on_reset;
     ble_hs_cfg.sync_cb = blufi_on_sync;

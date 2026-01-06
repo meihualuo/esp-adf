@@ -13,6 +13,7 @@ targets:
   - esp32p4
   - esp32c3
   - esp32c6
+  - esp32c5
 
 examples:
   - path: ../../examples/ai_agent/coze_ws_app
